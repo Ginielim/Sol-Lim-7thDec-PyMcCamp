@@ -67,6 +67,6 @@ def addition(num1,num2):
 
 addition(3,4)
 
-su
+supjection 
 ########################################################################
 # Additional exercises:
