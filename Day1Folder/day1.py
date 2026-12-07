@@ -61,12 +61,16 @@ intro()
 ########################################################################
 # Task 7:
 def addition(num1,num2):
-    num1 = 3
-    num2 = 4
+    # num1 = 3
+    # num2 = 4
     print(num1 + num2)
 
 addition(3,4)
 
-supjection 
+def sub(num1,num2):
+    print()
+
+
+
 ########################################################################
 # Additional exercises:
