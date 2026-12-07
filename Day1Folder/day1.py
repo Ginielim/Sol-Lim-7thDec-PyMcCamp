@@ -45,7 +45,7 @@ string2="Player"
 print(string1+string2)
 name = "Steve"
 food = "Apples"
-print("My name is"+" ")
+print("My name is"+" "+ name)
 ########################################################################
 # Task 6:
 
