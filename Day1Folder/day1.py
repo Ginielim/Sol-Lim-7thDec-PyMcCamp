@@ -28,7 +28,7 @@ var2 = 5
 
 var3 = var1 + var2
 var1 = var2 * var3
-
+var2 = var
 
 print(var3)
 print(var1)
