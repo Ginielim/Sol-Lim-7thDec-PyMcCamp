@@ -42,7 +42,7 @@ print(div)
 # Task 5:
 string1="Hello"
 string2="Player"
-print(string1+"string2")
+print(string1+string2)
 
 ########################################################################
 # Task 6:
