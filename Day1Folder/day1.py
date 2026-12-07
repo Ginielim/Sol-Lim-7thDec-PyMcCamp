@@ -66,6 +66,6 @@ def addition(num1,num2):
     print(num1 + num2)
 
 addition(3,4)
-addit
+addition(5,6)
 ########################################################################
 # Additional exercises:
