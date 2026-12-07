@@ -31,6 +31,8 @@ print(sum)
 
 
 mul = var2 * var1
+print(mul)
+
 var2 = var3 / var1
 
 
