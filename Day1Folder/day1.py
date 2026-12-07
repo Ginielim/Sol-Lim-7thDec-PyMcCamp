@@ -51,7 +51,7 @@ print("I like to eat"+" "+ food)
 # Task 6:
 def intro():
     print("Hello")
-    print("How have you been?") 
+    print("") 
           
 
 
