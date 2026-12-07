@@ -25,11 +25,11 @@ print(animal_3)
 # Task 4:
 var1 = 3 
 var2 = 5
-var3 = 
+var3 = 8
 sum = var1 + var2
 print(sum)
 
-minus =  - var2 
+minus = var3 - var2 
 
 mul = var2 * var1
 print(mul)
