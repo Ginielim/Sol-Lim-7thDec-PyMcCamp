@@ -68,7 +68,7 @@ def addition(num1,num2):
 addition(3,4)
 
 def sub(num1,num2):
-    print()
+    print(num1*)
 
 
 
