@@ -45,6 +45,7 @@ string2="Player"
 print(string1+string2)
 name = "Steve"
 food = "Apples"
+print()
 ########################################################################
 # Task 6:
 
