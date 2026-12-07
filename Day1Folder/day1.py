@@ -30,6 +30,7 @@ sum = var1 + var2
 print(sum)
 
 minus = var3 - var2 
+print
 
 mul = var2 * var1
 print(mul)
