@@ -12,7 +12,7 @@ print("Build great builds")
 print("My name is Sol Lim")
 print("I'm 12 years old")
 print("Yok Bin melaka")
-print(If I had 2,000 Dollars, I would buy a phone)
+print("If I had 2,000 Dollars, I would buy a phone")
 ########################################################################
 # Task 3:
 animal_1="Lion"##string
@@ -23,7 +23,11 @@ print(animal_2)
 print(animal_3)
 ########################################################################
 # Task 4:
+var1 = 3 
+var2 = 2
 
+var3 = var1 + var2
+print(var3)
 
 
 ########################################################################
