@@ -44,7 +44,7 @@ string1="Hello"
 string2="Player"
 print(string1+string2)
 name = "Steve"
-food = ""
+food = "Apples"
 ########################################################################
 # Task 6:
 
