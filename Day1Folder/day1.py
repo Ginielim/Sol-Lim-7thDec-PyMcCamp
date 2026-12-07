@@ -25,7 +25,7 @@ print(animal_3)
 # Task 4:
 var1 = 3 
 var2 = 5
-
+var3 = 
 sum = var1 + var2
 print(sum)
 
