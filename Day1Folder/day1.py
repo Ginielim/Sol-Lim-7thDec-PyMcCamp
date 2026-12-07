@@ -65,7 +65,7 @@ def addition(num1,num2):
     num2 = 4
     print(num1 + num2)
 
-addition()
-
+addition(3,4)
+addit
 ########################################################################
 # Additional exercises:
