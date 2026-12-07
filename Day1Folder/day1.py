@@ -29,6 +29,7 @@ var2 = 5
 sum = var1 + var2
 print(sum)
 
+ 
 
 mul = var2 * var1
 print(mul)
