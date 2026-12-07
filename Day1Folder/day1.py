@@ -29,7 +29,7 @@ var2 = 5
 sum = var1 + var2
 print(sum)
 
-min
+minus = var  
 
 mul = var2 * var1
 print(mul)
