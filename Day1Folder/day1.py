@@ -46,6 +46,7 @@ print(string1+string2)
 name = "Steve"
 food = "Apples"
 print("My name is"+" "+ name)
+print("")
 ########################################################################
 # Task 6:
 
