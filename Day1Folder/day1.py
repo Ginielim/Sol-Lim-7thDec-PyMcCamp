@@ -4,19 +4,23 @@ print("hello from day1")
 
 ########################################################################
 # Task 1:
-
+print("Build great builds")
 
 
 ########################################################################
 # Task 2:
-
-
-
+print("My name is Sol Lim")
+print("I'm 12 years old")
+print("Yok Bin melaka")
+print(If I had 2,000 Dollars, I would buy a phone)
 ########################################################################
 # Task 3:
-
-
-
+animal_1="Lion"##string
+animal_2="Meglodon"##string
+animal_3="Tiger"##string
+print(animal_1)
+print(animal_2)
+print(animal_3)
 ########################################################################
 # Task 4:
 
