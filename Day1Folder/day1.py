@@ -62,6 +62,7 @@ intro()
 # Task 7:
 def addition():
     num1 = 3
+    num2 = 4
     num
 
 
