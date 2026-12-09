@@ -35,7 +35,9 @@ num_items = input("how many items are you buying?")
 items = input("what items are you buying?")
 
 print(num_items)
-print(itemd)
+print(items)
+
+
 ########################################################################
 # Task 5:
 
