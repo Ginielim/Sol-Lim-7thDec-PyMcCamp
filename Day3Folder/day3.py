@@ -67,7 +67,7 @@ print("hello from day3")
 ########################################################################
 # Task 7:
 import random
-diveValue = random.randint(1,101)
+diveValue = random.randint()
 
 ########################################################################
 # Task 8:
