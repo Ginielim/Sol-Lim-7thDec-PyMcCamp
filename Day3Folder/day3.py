@@ -16,7 +16,7 @@ print("hello from day3")
 ########################################################################
 # Task 2:
 name = "Steve"#string var
-num_pens = 15 @
+num_pens = 15 #integar
 
 print(name)
 print(num_pens)
