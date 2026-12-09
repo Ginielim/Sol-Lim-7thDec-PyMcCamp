@@ -45,7 +45,8 @@ age1 = input("age1")
 age2 = input("age2")
 if age1 > age2:
     print("age1 is older")
-
+else:
+    
 
 
 
