@@ -44,7 +44,7 @@ print("The total cost of " +num_items + "apples" + "is $" + str(total_cost))
 age1 = input("age1")
 age2 = input("age2")
 if age1 > age2:
-    print
+    print(con)
 
 
 
