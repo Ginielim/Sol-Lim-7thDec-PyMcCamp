@@ -53,15 +53,15 @@ print("hello from day3")
 
 ########################################################################
 # Task 6:
-real_password = "passme"
+# real_password = "passme"
 
-user_input = input("what is the password?")
+# user_input = input("what is the password?")
 
-if real_password == user_input:
-    print("access granted")
+# if real_password == user_input:
+#     print("access granted")
 
-else:
-    print("access denied")
+# else:
+#     print("access denied")
 
 
 ########################################################################
