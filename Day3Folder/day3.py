@@ -15,7 +15,7 @@ print("hello from day3")
 
 ########################################################################
 # Task 2:
-name = "10"
+name = "Steve"
 num_pens = 15
 
 print(name)
