@@ -57,7 +57,8 @@ real_password = "passme"
 
 user_input = input("what is the password?")
 
-if real_password == user_input:pr
+if real_password == user_input:
+    print
 
 ########################################################################
 # Task 7:
