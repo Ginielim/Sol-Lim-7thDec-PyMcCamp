@@ -41,12 +41,12 @@ print("hello from day3")
 
 ########################################################################
 # Task 5:
-age1 = input("age1")
-age2 = input("age2")
-if age1 > age2:
-    print("age1 is older")
-else:
-    print("age2 is older")
+# age1 = input("age1")
+# age2 = input("age2")
+# if age1 > age2:
+#     print("age1 is older")
+# else:
+#     print("age2 is older")
 
 
 
