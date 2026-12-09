@@ -17,8 +17,8 @@ print(command)
 # Task 2:
 var1 = 50
 var2 = 20 
-print(var1 + strvar2))
-
+print(var1 + str(var2))
+print()
 
 ########################################################################
 # Task 3:
