@@ -55,7 +55,9 @@ print("hello from day3")
 # Task 6:
 real_password = "passme"
 
-user_input = input("what is the password" )
+user_input = input("what is the password?")
+
+
 
 ########################################################################
 # Task 7:
