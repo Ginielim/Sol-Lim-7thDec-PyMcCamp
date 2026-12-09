@@ -4,14 +4,14 @@ print("hello from day3")
 
 ########################################################################
 # Task 1:
-name = input("what is your name?")
-title = input("what is the title?")
-command = input("what is your command?")
-print(name)
+# name = input("what is your name?")
+# title = input("what is the title?")
+# command = input("what is your command?")
+# print(name)
 
-print(title) 
+# print(title) 
 
-print(command)
+# print(command)
 
 ########################################################################
 # Task 2:
