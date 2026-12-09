@@ -41,8 +41,8 @@ print("The total cost of " +num_items + "apples" + "is $" + str(total_cost))
 
 ########################################################################
 # Task 5:
-ps1 = input 
-
+ps1 = input()
+ps2 = in
 
 
 
