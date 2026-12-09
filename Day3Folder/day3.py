@@ -82,7 +82,7 @@ num2 = random.randint(1,100)
 
 sum = input(num1 + num2)
 
-user_input = input("Solve this")
+
 
 
 
