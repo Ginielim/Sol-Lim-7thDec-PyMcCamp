@@ -69,7 +69,7 @@ print("hello from day3")
 import random
 diveValue = random.randint()
 for i in range (1,100):
-    print()
+    print(i)
 
 
 ########################################################################
