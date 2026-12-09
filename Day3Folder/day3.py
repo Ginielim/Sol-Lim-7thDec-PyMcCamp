@@ -69,7 +69,7 @@ print("hello from day3")
 import random
 
 for i in range (1,100):
-    num = random
+    num = random.randint(1,)
 
 
 ########################################################################
