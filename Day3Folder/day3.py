@@ -71,7 +71,7 @@ import random
 for i in range (1,100):
     num = random.randint(1,100)
 
-    print
+    print(num)
 
 
 ########################################################################
