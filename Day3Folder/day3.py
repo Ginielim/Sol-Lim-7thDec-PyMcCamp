@@ -23,12 +23,12 @@ print(name + " bought " + str(num_pens) + " pens ")
 
 ########################################################################
 # Task 3:
-num1 = input("What is the first number")
-num2 = input("What is the second number")
+# num1 = input("What is the first number")
+# num2 = input("What is the second number")
 
-print(num1)
-print(num1) 
-print (num1 + "+" + num2 + "=" + str(int(num1) + int(num2)))
+# print(num1)
+# print(num1) 
+# print (num1 + "+" + num2 + "=" + str(int(num1) + int(num2)))
 ########################################################################
 # Task 4:
 cost_apples = 5
