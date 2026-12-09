@@ -31,11 +31,11 @@ print("hello from day3")
 # print (num1 + "+" + num2 + "=" + str(int(num1) + int(num2)))
 ########################################################################
 # Task 4:
-cost_apples = 5
-num_items = input("how many items are you buying?")
-total_cost = 5 * int(num_items)
+# cost_apples = 5
+# num_items = input("how many items are you buying?")
+# total_cost = 5 * int(num_items)
 
-print("The total cost of " +num_items + "apples" + "is $" + str(total_cost))
+# print("The total cost of " +num_items + "apples" + "is $" + str(total_cost))
 
 
 
