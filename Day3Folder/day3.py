@@ -28,7 +28,7 @@ num2 = input("What is the second number")
 
 print(num1)
 print(num1) 
-print (num1 + "+" + "=" + str())
+print (num1 + "+" + "=" + str(int))
 ########################################################################
 # Task 4:
 
