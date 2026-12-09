@@ -6,7 +6,7 @@ print("hello from day3")
 # Task 1:
 title = input("Lord")
 
-print()
+print(title)
 
 ########################################################################
 # Task 2:
