@@ -43,6 +43,7 @@ print("The total cost of " +num_items + "apples" + "is $" + str(total_cost))
 # Task 5:
 
 
+
 ########################################################################
 # Task 6:
 
