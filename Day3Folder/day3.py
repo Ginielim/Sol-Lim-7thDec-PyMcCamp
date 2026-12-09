@@ -77,8 +77,8 @@ for i in range (1,100):
 ########################################################################
 # Task 8:
 import random
-num1 = random.randint                                                                                                                                                                                                                                                                                                    
-num2 = random.randint
+num1 = random.randint(1,100)                                                                                                                                                                                                                                                                                                    
+num2 = random.randint()
 
 
 
