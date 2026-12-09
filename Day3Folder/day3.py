@@ -18,7 +18,7 @@ print("hello from day3")
 name = "Steve"#string var
 num_pens = 15 #integer
 
-print(name +"bought"+ num_pens)
+print(name +"bought"+ (num_pens))
 
 
 ########################################################################
