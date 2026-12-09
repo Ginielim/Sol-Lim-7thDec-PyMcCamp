@@ -69,6 +69,7 @@ print("hello from day3")
 import random
 diveValue = random.randint()
 
+
 ########################################################################
 # Task 8:
 
