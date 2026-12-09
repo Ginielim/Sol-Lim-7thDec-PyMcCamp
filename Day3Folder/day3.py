@@ -35,7 +35,7 @@ cost_apples = 5
 num_items = input("how many items are you buying?")
 total_cost = 5 * int(num_items)
 
-print("The total cost of " +num_)
+print("The total cost of " +num_items + "apples" + "is $" + str(total_cost))
 
 
 
