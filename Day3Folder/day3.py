@@ -24,7 +24,7 @@ print(name + " bought " + str(num_pens) + " pens ")
 ########################################################################
 # Task 3:
 num1 = input("What is the first number")
-num2 = input()
+num2 = input("What ")
 
 print(num1 + num2)
 
