@@ -66,12 +66,12 @@ print("hello from day3")
 
 ########################################################################
 # Task 7:
-import random
+# import random
 
-for i in range (1,100):
-    num = random.randint(1,100)
+# for i in range (1,100):
+#     num = random.randint(1,100)
 
-    print(num)
+#     print(num)
 
 
 ########################################################################
@@ -80,11 +80,13 @@ import random
 num1 = random.randint(1,100)                                                                                                                                                                                                                                                                                                    
 num2 = random.randint(1,100)
 
-sum = input(num1 + num2)
+sum = num1 + num2
 
 user_input = input(num1 + "+" + str(num2) + "= ")
 if int(user_input) == sum:
-    print ("You are sm")
+    print ("You are smart")
+else:
+    print("Go see the principal")   
 
 
 ########################################################################
